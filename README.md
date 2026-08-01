@@ -193,20 +193,20 @@ Test set performance:
 
 ### 5.2 Actual vs Predicted
 
-![Actual vs Predicted](./images/actual_vs_predicted.png)
+![Actual vs Predicted](2bc4de73-8764-4974-8b3c-4815a7cb3f8a.png)
 
 - Points cluster around the 45° line, indicating strong agreement.
 - Slight overestimation for low‑priced homes and underestimation for luxury homes.
 
 ### 5.3 Residuals
 
-![Residuals vs Predicted](./images/residuals_vs_predicted.png)
+![Residuals vs Predicted](b316efdf-e904-4893-9967-959f7b28ef86.png)
 
 - Residuals are centred around zero – no systematic bias.
 - Variance increases with price (heteroscedasticity), common in housing data.
 - Q‑Q plot shows heavy tails, confirming a few extreme errors.
 
-![Residual Distribution](./images/residual_distribution.png)
+![Residual Distribution](596dca8e-2cdd-4529-9e8c-5be2082bb282.png)
 
 - The distribution is approximately normal with a peak near zero, confirming good predictive performance.
 
@@ -239,7 +239,7 @@ Test set performance:
 
 SHAP summary plot reveals the direction and magnitude of each feature's impact.
 
-![SHAP Summary](./images/shap_summary.png)
+![SHAP Summary](eae5d518-8621-469a-8fe8-d283f4c9915c.png)
 
 - **Overall Qual**: large positive SHAP for high values, negative for low values.
 - **Gr Liv Area**: non‑linear effect – only properties above ~2,500 sq ft show strong positive impact.
@@ -250,7 +250,7 @@ SHAP summary plot reveals the direction and magnitude of each feature's impact.
 
 ### 6.3 Learning Curves
 
-![Learning Curves](./images/learning_curves.png)
+![Learning Curves](7618d7c9-2fe3-4f8a-9e53-703c2ee5381a.png)
 
 - Training RMSE is consistently lower than CV RMSE (mild overfitting).
 - CV RMSE decreases with more data, indicating potential for further improvement with additional samples.
